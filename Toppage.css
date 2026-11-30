@@ -15,10 +15,8 @@ body {
 
 .image-box {
     position: relative;
-    /* 基準にする */
     width: 100%;
     max-width: 100%;
-    /* 画像の幅に合わせて調整 */
 }
 
 .image-box img {
