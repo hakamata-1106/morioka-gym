@@ -130,3 +130,8 @@ margin-bottom: -50px;
   border-top: 1px solid #eee;
   line-height: 1.6;
 }
+.faq-answer img{
+text-align: center;
+max-height: 70%;
+margin: auto 50px;
+}
