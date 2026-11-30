@@ -68,4 +68,5 @@ footer{
     background-color: #2A2A2A;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
