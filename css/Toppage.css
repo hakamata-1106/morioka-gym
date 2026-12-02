@@ -14,15 +14,15 @@ body {
 }
 
 .image-box {
-    position: relative;
-    width: 100%;
-    max-width: 100%;
-}
-
-.image-box img {
-    width: 100%;
-    height: auto;
-    display: block;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('/img/ToppageImg/MoriokaStation.webp ');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .overlay-text {
@@ -39,6 +39,7 @@ body {
 .introduction {
     text-align: center;
     font-size: 32px;
+    margin: 40px 0;
 }
 
 .morioka-station {
@@ -50,6 +51,8 @@ body {
 .land {
     display: flex;
     align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
 }
 
 .land-text {
@@ -60,6 +63,7 @@ body {
 .indoor {
     text-align: center;
     font-size: 32px;
+    margin: 40px 0;
 }
 
 .indoor-pic {
@@ -69,6 +73,7 @@ body {
 .access {
     text-align: center;
     font-size: 32px;
+    margin: 40px 0; 
 }
 
 .traffic {

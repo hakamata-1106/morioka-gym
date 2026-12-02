@@ -11,19 +11,25 @@ body {
 }
 
 .profile-title {
-    background-color: rgba(0, 0, 0, 0.5);
-    background-image: url('Profile_img/gym2.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('/img/Profile_img/gym2.jpg');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     text-align: center;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .title-text {
     color: white;
-    padding: 10px;
     display: inline-block;
-    margin: 20px auto;
+}
+
+.title-text h1 {
+    font-size: 48px;
+    margin: 0;
 }
 
 .profile-content {
@@ -42,7 +48,7 @@ body {
     object-fit: cover;
     margin-bottom: 10px;
     border-radius: 20px 20px 0 0;
-}   
+}
 
 .profile-content .name {
     font-weight: bold;
@@ -53,7 +59,8 @@ body {
 
 .profile-content .position {
     font-weight: bold;
-    font-size: 18px;  /* ここのフォントサイズ8の倍数だと物足りないので18で調整してます */
+    font-size: 18px;
+    /* ここのフォントサイズ8の倍数だと物足りないので18で調整してます */
     text-align: center;
     color: #1577ff;
     margin: 0 auto;

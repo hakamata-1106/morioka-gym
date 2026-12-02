@@ -1,10 +1,10 @@
 @charset "utf-8";
 
-html{
+html {
     scroll-behavior: smooth;
 }
 
-body{
+body {
     margin: 0;
 }
 
@@ -19,7 +19,7 @@ h1 {
     margin: 10px 8px 0;
 }
 
-.scroll-list{
+.scroll-list {
     display: flex;
     justify-content: center;
     margin: 0 8px;
@@ -36,16 +36,17 @@ h1 {
     margin: 15px;
 }
 
-.scroll-a:hover{
+.scroll-a:hover {
     color: white;
     background-color: rgb(194, 179, 110);
     border: 3px solid rgb(194, 179, 110);
 }
 
 .contents {
-    img{
+    img {
         width: 150px;
     }
+
     height: 150px;
     color: rgb(194, 179, 110);
     display: flex;
@@ -55,7 +56,7 @@ h1 {
     margin: 0 8px 10px;
 }
 
-h3{
+h3 {
     color: rgb(194, 179, 110);
     margin-left: 15px;
 }
@@ -70,32 +71,33 @@ h4 {
     margin: 0 8px;
 }
 
-p{
+p {
     margin: 15px;
 }
 
-#F1{
+#F1 {
     scroll-margin-top: 160px;
 }
 
-#F2{
+#F2 {
     scroll-margin-top: 160px;
 }
 
-#infoandaccess{
+#infoandaccess {
     scroll-margin-top: 160px;
 }
 
-.info-list{
+.info-list {
     display: flex;
     justify-content: center;
 }
 
-.info-box{
+.info-box {
     height: 130px;
     width: 18%;
     border: 2px solid rgb(194, 179, 110);
-    p{
+
+    p {
         height: 55px;
         width: 100%;
         color: white;
@@ -105,24 +107,28 @@ p{
         align-items: center;
         justify-content: center;
     }
-    img{
+
+    img {
         width: 50px;
     }
+
     margin: 15px;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.access{
-    iframe{
+.access {
+    iframe {
         width: 50%;
         margin: 10px;
     }
-    .store-info{
+
+    .store-info {
         width: 50%;
         margin: 5px;
     }
+
     width: 80%;
     margin: 10px;
     color: white;
@@ -131,6 +137,6 @@ p{
     justify-content: center;
 }
 
-.gym-name{
+.gym-name {
     font-size: 32px;
 }

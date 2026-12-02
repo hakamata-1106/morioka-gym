@@ -7,7 +7,7 @@ body {
 }
 
 .program-title {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('Program_img/gym3.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('/img/Program_img/gym3.jpg');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -29,30 +29,30 @@ body {
 }
 
 .program-all {
-  text-align: center;
-  font-size: 24px;
-  margin-top: 50px;
+    text-align: center;
+    font-size: 24px;
+    margin-top: 50px;
 }
 
 .program-name {
-  font-size: 32px;
-  font-weight: bold;
-  padding-bottom: 4px; 
-  text-decoration: underline 6px solid #D4AF37  ;
+    font-size: 32px;
+    font-weight: bold;
+    padding-bottom: 4px;
+    text-decoration: underline 6px solid #D4AF37;
 }
 
 .program-info {
-  font-size: 16px;
+    font-size: 16px;
 }
 
 .program-img {
-  display: flex;
-  justify-content: center;
+    display: flex;
+    justify-content: center;
 }
 
 .program-img img {
-  width: 400px;
-  padding: 10px 30px 10px 30px;
+    width: 400px;
+    padding: 10px 30px 10px 30px;
 }
 
 
@@ -62,7 +62,7 @@ body {
     margin-top: 50px;
     text-align: center;
     background-color: white;
-    border-collapse: collapse; 
+    border-collapse: collapse;
 }
 
 .program-table-last {
@@ -71,18 +71,19 @@ body {
     margin-top: 50px;
     text-align: center;
     background-color: white;
-    border-collapse: collapse; 
+    border-collapse: collapse;
     margin-bottom: 50px;
 }
 
-.program-table th , .program-table-last th {
+.program-table th,
+.program-table-last th {
     background-color: black;
     color: #ffffff;
     padding: 15px;
 }
 
-.program-table td , .program-table-last td {
+.program-table td,
+.program-table-last td {
     padding: 12px;
     border: 1px solid #ddd;
 }
-
