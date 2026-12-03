@@ -9,14 +9,16 @@ body {
 }
 
 h1 {
-    font-size: 32px;
+    font-size: 48px;
+    height: 350px;
     color: white;
-    background-color: rgb(194, 179, 110);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("/img/PricePlanimg/PricePlan_danberu.jpg");
     background-size: cover;
     display: flex;
+    background-position: center;
     align-items: center;
-    padding: 40px 0px 40px 50px;
-    margin: 10px 8px 0;
+    justify-content: center;
+    margin:0;
 }
 
 .scroll-list {
@@ -69,6 +71,7 @@ h4 {
     display: flex;
     align-items: center;
     margin: 0 8px;
+    margin-bottom: 20px;
 }
 
 p {
@@ -130,7 +133,7 @@ p {
     }
 
     width: 80%;
-    margin: 10px;
+    margin: 0 auto;
     color: white;
     background-color: rgb(194, 179, 110);
     display: flex;
@@ -139,4 +142,8 @@ p {
 
 .gym-name {
     font-size: 32px;
+}
+
+footer {
+    margin-top: 20px;
 }
