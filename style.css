@@ -1,52 +1,55 @@
 @charset "utf-8";
 /*フォントサイズは基本8の倍数*/
 
-header{
+header {
     height: 60px;
     background-color: #2A2A2A;
-    padding: 20px;
+    /* padding: 20px; */
     display: flex;
     align-items: center;
     position: sticky;
     top: 0px;
-    z-index:10000;
+    z-index: 10000;
 }
 
-a{
+a {
     color: rgb(194, 179, 110);
     text-decoration: none;
 }
 
-.top-page{
-    a{
+.top-page {
+    a {
         width: 100%;
         display: flex;
         align-items: center;
     }
-    img{
+
+    img {
         width: 80px;
     }
-    p{
+
+    p {
         flex: 1;
         margin: 0;
     }
+
     font-size: 24px;
     width: 36%;
 }
 
-.sub-page-list{
+.sub-page-list {
     width: 17%;
     display: flex;
     justify-content: center;
 }
 
-.sub-page{
+.sub-page {
     position: relative;
     display: inline-block;
-    
+
 }
 
-.sub-page::after{
+.sub-page::after {
     position: absolute;
     left: 0;
     content: '';
@@ -59,15 +62,18 @@ a{
     transition: transform 0.3s;
 }
 
-.sub-page:hover::after{
+.sub-page:hover::after {
     transform: scaleX(1);
 }
 
-footer{
+footer {
     height: 40px;
     color: rgb(194, 179, 110);
     background-color: #2A2A2A;
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
+    padding: 20px 0;
+    
 }
